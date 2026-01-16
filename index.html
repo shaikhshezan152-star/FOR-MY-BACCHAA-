@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>For My Bacchaa Hania ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --rose-light: #fff5f7;
+        --rose-accent: #f43f5e;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        background: radial-gradient(circle at top left, #fff5f7 0%, #ffe4e6 50%, #fecdd3 100%);
+        font-family: 'Quicksand', sans-serif;
+        min-height: -webkit-fill-available;
+      }
+      html {
+        height: -webkit-fill-available;
+      }
+      .font-pacifico {
+        font-family: 'Pacifico', cursive;
+      }
+      /* Optimized petal animation for mobile performance */
+      @keyframes fall {
+        0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+        15% { opacity: 0.8; }
+        100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+      }
+      .petal {
+        position: fixed;
+        top: -10%;
+        z-index: 0;
+        pointer-events: none;
+        animation: fall linear infinite;
+        will-change: transform, opacity;
+      }
+      /* Prevent text selection to feel like a native app */
+      * {
+        -webkit-tap-highlight-color: transparent;
+        user-select: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.26.2",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
